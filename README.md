@@ -1,7 +1,7 @@
 
-# Simple BitTorrent (Build-Your-Own-X style)
+# Simple BitTorrent 
 
-Educational BitTorrent client implemented in Python (inspired by "Build Your Own X" exercises).
+ BitTorrent client implemented in Python 
 
 **Features**
 - Parses single-file `.torrent` (bencode)
